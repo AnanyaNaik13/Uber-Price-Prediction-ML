@@ -9,8 +9,8 @@ from math import radians, sin, cos, sqrt, atan2
 from datetime import datetime, time
 
 # Load trained model
-with open("uber_model.pkl", "rb") as file:
-    model = pickle.load(file)
+import joblib
+model = joblib.load("uber_model_compressed.pkl")
 
 # Page configuration
 st.set_page_config(
