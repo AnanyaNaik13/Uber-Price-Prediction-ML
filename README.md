@@ -67,10 +67,10 @@ Uber-Price-Prediction-ML/
 ├── Uber price prediction.ipynb
 ├── requirements.txt
 ├── README.md
-└── uber_model.pkl
+└── uber_model_compressed.pkl
 ```
 
-**Note:** The trained model file (`uber_model.pkl`) is not included in this GitHub repository because of its large size. It must be downloaded or placed separately in the project directory before running the application.
+
 
 ## Installation and Setup
 
@@ -107,7 +107,7 @@ pip install -r requirements.txt
 
 ### 5. Add the Trained Model
 
-Place the `uber_model.pkl` file in the project directory, alongside `uberui.py`.
+Place the `uber_model_compressed.pkl` file in the project directory, alongside `uberui.py`.
 
 ### 6. Run the Streamlit Application
 
