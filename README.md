@@ -1,6 +1,11 @@
 # Uber Fare Prediction
 
 An end-to-end Machine Learning project that predicts Uber ride fares in New York City based on pickup and dropoff locations, passenger count, and pickup date and time.
+## 🚀 Live Demo
+
+Try the deployed Uber Price Prediction application here:
+
+**[Click here to view the Working Demo](https://uber-price-prediction-ml-et7tm4j2wnuu47piypcg9m.streamlit.app/)**
 
 ## Project Overview
 
